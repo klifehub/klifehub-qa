@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Document ID | AI-001 |
-| Version | 1.3 |
+| Version | 1.4 |
 | Status | In Progress — partial baseline |
 | Product | K-Life Hub |
 | Base URL | https://klifehub.net/ |
@@ -61,7 +61,22 @@ The following observations were reported by the site owner during a manual visua
 | AI-H14 | Article links | “Read more” links visibly change appearance on hover | Hover styling observed only |
 | AI-H15 | News navigation | “All news” visibly changes appearance on hover | Hover styling observed only |
 
-## 3.1. Health page (/health) — owner-reported observations\n\nThe following information was reported by the owner after a visual review of the page. It records visible structure only and does not verify search, filtering, card actions, or links.\n\n| ID | Area | Observation | Note |\n|---|---|---|---|\n| AI-HE01 | Page heading | “Health — dietary supplement reference” | Heading text recorded from owner report |\n| AI-HE02 | Categories/filters | “All”, “Immunity”, “Vitamins”, “Nutrition”, “Digestion”, “Omega”, “Plant extracts”, “Minerals”, “Lutein” | Labels recorded from owner report; functionality not tested |\n| AI-HE03 | Search | “Search by name” field | Presence recorded; search not executed |\n| AI-HE04 | Cards | Two product cards appear in the upper area; further cards below are arranged in groups of three | Exact total count and card titles have not yet been recorded |\n| AI-HE05 | Card content | Cards show a category/section reference, title, short description, and a “Learn more” button | Button destination and behavior not checked |\n\n## 4. Preliminary interactive elements inventory
+## 3.1. Health page (/health) — owner-reported observations\n\nThe following information was reported by the owner after a visual review of the page. It records visible structure only and does not verify search, filtering, card actions, or links.\n\n| ID | Area | Observation | Note |\n|---|---|---|---|\n| AI-HE01 | Page heading | “Health — dietary supplement reference” | Heading text recorded from owner report |\n| AI-HE02 | Categories/filters | “All”, “Immunity”, “Vitamins”, “Nutrition”, “Digestion”, “Omega”, “Plant extracts”, “Minerals”, “Lutein” | Labels recorded from owner report; functionality not tested |\n| AI-HE03 | Search | “Search by name” field | Presence recorded; search not executed |\n| AI-HE04 | Cards | Two product cards appear in the upper area; further cards below are arranged in groups of three | Exact total count and card titles have not yet been recorded |\n| AI-HE05 | Card content | Cards show a category/section reference, title, short description, and a “Learn more” button | Button destination and behavior not checked |\n\n## 3.2. Beauty page (/beauty) — owner-reported observations
+
+The information below comes from a screen photo and the owner's follow-up clarification. It records visible page structure only; search, filters, side navigation, buttons, and links were not activated or tested.
+
+| ID | Area | Observation | Note |
+|---|---|---|---|
+| AI-BE01 | Page heading | Eyebrow “Korean cosmetics”; main heading “Step-by-step care” | Visible text in the photo |
+| AI-BE02 | Description | Products are arranged by care sequence, from cleansing to cream; users are instructed to choose a step on the left and check ingredients and usage on the packaging | Text visible in the photo |
+| AI-BE03 | Categories/filters | “All” — 88; “Skincare” — 56; “Decorative cosmetics” — 18; “Accessories and devices” — 3; “Sun protection” — 6; “For men” — 5 | Labels and counts visible; filtering not tested |
+| AI-BE04 | Step navigation | “All steps” — 88; “Cleansing” — 9; “Peeling” — 2; “Toner” — 5; “Cream” — 6 | Visible portion of the list; further steps below are not established |
+| AI-BE05 | Search | “Search by name” field | Presence recorded; search not executed |
+| AI-BE06 | Listing heading | “All products” | Visible heading above the card area |
+| AI-BE07 | Cards | Three cards are visible in the upper area: “Atomy Instant Beauty Spray”, “Atomy Absolute 24K Gold Night Mask”, and “Atomy CellActive Ampoule” | Only visible cards recorded; total count not established |
+| AI-BE08 | Card structure | Product cards contain a section/category label, short description, title, and “Learn more” button | Owner confirmed that this card format repeats further down the page; total number and order of all cards have not been counted |
+
+## 4. Preliminary interactive elements inventory
 
 | ID | Page | Element | Evidence | Current status | Manual verification needed |
 |---|---|---|---|---|---|
@@ -153,4 +168,5 @@ No PASS/FAIL results or bug reports are created by this inventory. Hover appeara
 | 1.0 | 2026-12-24 | Created partial route and control inventory from public homepage links and accessible page content. |
 | 1.1 | 2026-12-24 | Added homepage visual inventory from the owner's manual walkthrough; recorded header, categories, guides, news, hover appearance, and known RU-language limitation. |
 | 1.2 | 2026-12-24 | Added owner-reported homepage footer inventory: Pinterest for Russian-speaking users, Pinterest for English-speaking users, and “All rights reserved”. |\n| 1.3 | 2026-12-24 | Added partial visual inventory of /health: heading, category labels, search field, and card layout. Card titles and control behavior remain unrecorded/unverified. |
+| 1.4 | 2026-12-24 | Added partial visual inventory of /beauty: heading, description, category counts, step navigation, search, and repeated card structure. Element behavior remains untested. |
 
