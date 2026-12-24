@@ -61,7 +61,19 @@ The following observations were reported by the site owner during a manual visua
 | AI-H14 | Article links | “Read more” links visibly change appearance on hover | Hover styling observed only |
 | AI-H15 | News navigation | “All news” visibly changes appearance on hover | Hover styling observed only |
 
-## 3.1. Health page (/health) — owner-reported observations\n\nThe following information was reported by the owner after a visual review of the page. It records visible structure only and does not verify search, filtering, card actions, or links.\n\n| ID | Area | Observation | Note |\n|---|---|---|---|\n| AI-HE01 | Page heading | “Health — dietary supplement reference” | Heading text recorded from owner report |\n| AI-HE02 | Categories/filters | “All”, “Immunity”, “Vitamins”, “Nutrition”, “Digestion”, “Omega”, “Plant extracts”, “Minerals”, “Lutein” | Labels recorded from owner report; functionality not tested |\n| AI-HE03 | Search | “Search by name” field | Presence recorded; search not executed |\n| AI-HE04 | Cards | Two product cards appear in the upper area; further cards below are arranged in groups of three | Exact total count and card titles have not yet been recorded |\n| AI-HE05 | Card content | Cards show a category/section reference, title, short description, and a “Learn more” button | Button destination and behavior not checked |\n\n## 3.2. Beauty page (/beauty) — owner-reported observations
+## 3.1. Health page (/health) — owner-reported observations
+
+The following information was reported by the owner after a visual review of the page. It records visible structure only and does not verify search, filtering, card actions, or links.
+
+| ID | Area | Observation | Note |
+|---|---|---|---|
+| AI-HE01 | Page heading | “Health — dietary supplement reference” | Heading text recorded from owner report |
+| AI-HE02 | Categories/filters | “All”, “Immunity”, “Vitamins”, “Nutrition”, “Digestion”, “Omega”, “Plant extracts”, “Minerals”, “Lutein” | Labels recorded from owner report; functionality not tested |
+| AI-HE03 | Search | “Search by name” field | Presence recorded; search not executed |
+| AI-HE04 | Cards | Two product cards appear in the upper area; further cards below are arranged in groups of three | Exact total count and card titles have not yet been recorded |
+| AI-HE05 | Card content | Cards show a category/section reference, title, short description, and a “Learn more” button | Button destination and behavior not checked |
+
+## 3.2. Beauty page (/beauty) — owner-reported observations
 
 The information below comes from a screen photo and the owner's follow-up clarification. It records visible page structure only; search, filters, side navigation, buttons, and links were not activated or tested.
 
@@ -171,7 +183,8 @@ No PASS/FAIL results or bug reports are created by this inventory. Hover appeara
 |---|---|---|
 | 1.0 | 2026-12-24 | Created partial route and control inventory from public homepage links and accessible page content. |
 | 1.1 | 2026-12-24 | Added homepage visual inventory from the owner's manual walkthrough; recorded header, categories, guides, news, hover appearance, and known RU-language limitation. |
-| 1.2 | 2026-12-24 | Added owner-reported homepage footer inventory: Pinterest for Russian-speaking users, Pinterest for English-speaking users, and “All rights reserved”. |\n| 1.3 | 2026-12-24 | Added partial visual inventory of /health: heading, category labels, search field, and card layout. Card titles and control behavior remain unrecorded/unverified. |
+| 1.2 | 2026-12-24 | Added owner-reported homepage footer inventory: Pinterest for Russian-speaking users, Pinterest for English-speaking users, and “All rights reserved”. |
+| 1.3 | 2026-12-24 | Added partial visual inventory of /health: heading, category labels, search field, and card layout. Card titles and control behavior remain unrecorded/unverified. |
 | 1.4 | 2026-12-24 | Added partial visual inventory of /beauty: heading, description, category counts, step navigation, search, and repeated card structure. Element behavior remains untested. |
 | 1.5 | 2026-12-24 | Added the owner's clarification that the Personal Care section (/care) is under development; content inventory is postponed. |
 
