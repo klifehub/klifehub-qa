@@ -1,5 +1,7 @@
 # K-Life Hub — QA Portfolio
 
+[English](README.md) | [Русский](README.ru.md)
+
 **Project:** Quality assurance of the public informational website https://klifehub.net/  
 **Repository:** klifehub/klifehub-qa  
 **Project status:** Stage 1 — repository setup  
