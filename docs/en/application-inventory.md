@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Document ID | AI-001 |
-| Version | 1.1 |
+| Version | 1.2 |
 | Status | In Progress — partial baseline |
 | Product | K-Life Hub |
 | Base URL | https://klifehub.net/ |
@@ -97,9 +97,22 @@ These are route-based candidate journeys, not executed test cases.
 | HTTP status and redirect chain | Partially observed | Clean route navigation surfaced from .html links; status codes and full chain unknown |
 | External Atomy destinations | Not yet inventoried | Must identify actual links in pages before recording |
 | Other external sources | Partially observed | HemoHIM article exposes cited sources; every target not yet opened |
-| Footer links | Not yet inventoried | Requires manual page review |
+| Footer | Partially inventoried from owner observation | Pinterest and Pinterest In social links, plus “All rights reserved”; no other footer content reported |
 
-## 7. Manual browser review required
+## 7. Homepage footer inventory
+
+The owner reports that the homepage footer contains Pinterest, Pinterest In, and “All rights reserved”. No other footer elements were found during the review. Social-link destinations and click behavior have not been verified. Contacts and a privacy-policy link were not found.
+
+| ID | Area | Observation | Status |
+|---|---|---|---|
+| AI-F01 | Social links | Pinterest | Visible label reported; destination not verified |
+| AI-F02 | Social links | Pinterest In | Label recorded as reported; destination not verified |
+| AI-F03 | Copyright | “All rights reserved” | Visible text reported |
+| AI-F04 | Other footer content | No other elements reported | Contacts and privacy-policy link not found in owner's review |
+
+## 8. Manual browser review required
+
+Next task: open `/health` and inventory its visible structure from top to bottom. Record the page title/headings, sections, cards, product/material titles, search/filter controls, buttons, and link labels. Do not click controls or assign PASS/FAIL. Text is sufficient; screenshots are optional.
 
 The owner can complete the inventory using a normal browser. No site changes are required.
 
@@ -112,7 +125,7 @@ Next manual inventory task:
 
 After the homepage footer is inventoried, continue with one page at a time: /health, /beauty, /care, /news, then the guide pages. For each page, first record visible structure and controls; functional checks will be issued separately.
 
-## 8. Open questions and unknowns
+## 9. Open questions and unknowns
 
 - What are the complete header and footer destinations?
 - What is the actual enabled/disabled behavior of the homepage “Find” button?
@@ -125,7 +138,7 @@ After the homepage footer is inventoried, continue with one page at a time: /hea
 - Which external Atomy and third-party destinations are present?
 - How do the pages render at mobile/tablet/desktop viewports?
 
-## 9. Scope and limitations
+## 10. Scope and limitations
 
 Included: publicly accessible K-Life Hub pages, navigation, editorial content, category pages, visible controls, and outbound links.
 
@@ -133,9 +146,10 @@ Excluded: functionality owned by external Atomy services, and any site-owned acc
 
 No PASS/FAIL results or bug reports are created by this inventory. Hover appearance is recorded as a visual observation only. Control behavior remains unverified until executed and recorded in a separate test run.
 
-## 10. Change history
+## 11. Change history
 
 | Version | Date | Change |
 |---|---|---|
 | 1.0 | 2026-12-24 | Created partial route and control inventory from public homepage links and accessible page content. |
 | 1.1 | 2026-12-24 | Added homepage visual inventory from the owner's manual walkthrough; recorded header, categories, guides, news, hover appearance, and known RU-language limitation. |
+| 1.2 | 2026-12-24 | Added owner-reported homepage footer inventory: Pinterest, Pinterest In, and “All rights reserved”. |
