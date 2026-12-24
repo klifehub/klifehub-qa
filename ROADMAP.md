@@ -79,7 +79,7 @@ The exact live page inventory, page templates, navigation elements, interactive 
 | # | Stage | Planned state | Completion evidence |
 |---:|---|---|---|
 | 1 | Repository and project foundation | IN PROGRESS | Repository, bilingual README, this roadmap, project conventions and initial documentation committed and verified. |
-| 2 | Product analysis and test planning | NOT STARTED | Inspected page inventory, scope, strategy, plan, environment, risks and traceability. |
+| 2 | Product analysis and test planning | IN PROGRESS | Inspected page inventory, scope, strategy, plan, environment, risks and traceability. |
 | 3 | Comprehensive manual testing | NOT STARTED | Approved checklists/cases, real execution runs, evidence and summary. |
 | 4 | Defect management and retesting | NOT STARTED | Reproducible defect records, lifecycle and retest history, if defects are found. |
 | 5 | Python/Selenium/pytest automation | NOT STARTED | Maintainable tests, setup instructions, execution records and limitations. |
@@ -148,6 +148,8 @@ Artifacts:
 - Sitemap/robots observations.
 
 ### 5.2 Product overview
+**Status: BASELINE DOCUMENT CREATED — PO-001 v1.0.** English and Russian files are committed under `docs/en/` and `docs/ru/`. The overview is a factual baseline; interactive behavior and complete route inventory remain unverified.
+
 Document:
 - Product purpose and target visitor tasks.
 - Main content areas and information architecture.
