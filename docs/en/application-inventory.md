@@ -25,7 +25,7 @@ Evidence limitation: the initial route inventory was based on public page extrac
 | AI-P01 | / | Homepage | Main entry, category links, featured guides, news entry | Direct | Logo; material search; category links; featured guides; news links | Partially inventoried from owner observation; behavior mostly unverified |
 | AI-P02 | /health | Category landing | Dietary supplement reference and health content | Homepage category link | “Health — dietary supplement reference” heading; category labels; search by name; product cards | Partially inventoried from owner observation; links and behavior unverified |
 | AI-P03 | /beauty | Category landing | Beauty and makeup content | Homepage category link | Search input; page elements from preliminary extraction | Route observed; manual page inventory pending |
-| AI-P04 | /care | Category landing | Personal-care content | Homepage category link | Search input; page elements from preliminary extraction | Route observed; manual page inventory pending |
+| AI-P04 | /care | Category section | Personal-care content | Homepage category entry | Owner reports that the section is under development; page content and availability are not inventoried until it is ready |
 | AI-P05 | /news | News listing | News and site updates entry point | Homepage news link | News/update section and “All news” entry observed on homepage | Route observed; listing details pending |
 | AI-P06 | /hemohim | Editorial/product guide | HemoHIM informational article | Homepage featured content | Guide entry observed on homepage | Route observed; detailed page inventory pending |
 | AI-P07 | /absolute-cellactive | Editorial/product guide | Absolute CellActive line overview | Homepage featured content | Guide entry observed on homepage | Route observed; detailed page inventory pending |
@@ -51,7 +51,7 @@ The following observations were reported by the site owner during a manual visua
 | AI-H04 | Header | RU language option is present but does not currently work because the Russian-language version is not ready | Owner-reported current limitation; not treated as a defect |
 | AI-H05 | Category navigation | Longevity category is present | Exact destination and click behavior pending |
 | AI-H06 | Category navigation | Beauty and Makeup category is present | Exact destination and click behavior pending |
-| AI-H07 | Category navigation | Personal Care category is present | Exact destination and click behavior pending |
+| AI-H07 | Category navigation | Personal Care category is present, but the section is under development | Status confirmed by the owner; navigation and page availability have not been tested |
 | AI-H08 | Category navigation | Home and Household is marked as in development | No working destination confirmed |
 | AI-H09 | Guides and reviews | Useful Guides and Reviews section is present | Section content inventoried partially below |
 | AI-H10 | Featured guides | HemoHIM and Absolute CellActive entries are present | Link destinations not manually confirmed in this walkthrough |
@@ -75,6 +75,10 @@ The information below comes from a screen photo and the owner's follow-up clarif
 | AI-BE06 | Listing heading | “All products” | Visible heading above the card area |
 | AI-BE07 | Cards | Three cards are visible in the upper area: “Atomy Instant Beauty Spray”, “Atomy Absolute 24K Gold Night Mask”, and “Atomy CellActive Ampoule” | Only visible cards recorded; total count not established |
 | AI-BE08 | Card structure | Product cards contain a section/category label, short description, title, and “Learn more” button | Owner confirmed that this card format repeats further down the page; total number and order of all cards have not been counted |
+
+## 3.3. Care section (/care) — development status
+
+According to the owner, the Personal Care section is under development. Inventory of the page content is postponed until it is ready. Its presence in the preliminary URL list does not confirm that the section is published or accessible to users.
 
 ## 4. Preliminary interactive elements inventory
 
@@ -169,4 +173,5 @@ No PASS/FAIL results or bug reports are created by this inventory. Hover appeara
 | 1.1 | 2026-12-24 | Added homepage visual inventory from the owner's manual walkthrough; recorded header, categories, guides, news, hover appearance, and known RU-language limitation. |
 | 1.2 | 2026-12-24 | Added owner-reported homepage footer inventory: Pinterest for Russian-speaking users, Pinterest for English-speaking users, and “All rights reserved”. |\n| 1.3 | 2026-12-24 | Added partial visual inventory of /health: heading, category labels, search field, and card layout. Card titles and control behavior remain unrecorded/unverified. |
 | 1.4 | 2026-12-24 | Added partial visual inventory of /beauty: heading, description, category counts, step navigation, search, and repeated card structure. Element behavior remains untested. |
+| 1.5 | 2026-12-24 | Added the owner's clarification that the Personal Care section (/care) is under development; content inventory is postponed. |
 
