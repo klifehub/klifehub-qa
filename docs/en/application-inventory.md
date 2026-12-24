@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Document ID | AI-001 |
-| Version | 1.0 |
+| Version | 1.1 |
 | Status | In Progress — partial baseline |
 | Product | K-Life Hub |
 | Base URL | https://klifehub.net/ |
@@ -16,21 +16,21 @@
 
 This document records public routes and page elements discovered during a preliminary review of the live website. It is an inventory baseline, not a runtime test report. It does not claim that every URL or control has been discovered.
 
-Evidence limitation: page content was inspected through public page extraction and links exposed by the homepage. Interactive behavior, complete sitemap coverage, footer navigation, responsive layouts, browser behavior, and control outcomes have not been verified in a hands-on browser session.
+Evidence limitation: the initial route inventory was based on public page extraction and links exposed by the homepage. The homepage visual inventory below additionally records the site owner's own desktop-browser observations. Interactive behavior beyond the explicitly described hover appearance, complete sitemap coverage, footer navigation, responsive layouts, and browser behavior have not been verified.
 
 ## 2. Discovered route inventory
 
 | ID | Observed route | Page type | Purpose/content | Entry point | Observed elements/links | State |
 |---|---|---|---|---|---|---|
-| AI-P01 | / | Homepage | Main entry, category links, featured guides, news entry | Direct | Category links; featured article links; “All news” link; close control shown in extracted view | Observed; behavior not verified |
-| AI-P02 | /health | Category landing | Health supplements and vitamins reference | Homepage category link | Search input; empty-state text; × button | Observed; control behavior not verified |
-| AI-P03 | /beauty | Category landing | Korean skincare organized by care steps | Homepage category link | “All products” control/label; search input; empty-state text; × button | Observed; control behavior not verified |
-| AI-P04 | /care | Category landing | Everyday personal-care products organized by area | Homepage category link | “All products” control/label; search input; empty-state text; × button | Observed; control behavior not verified |
-| AI-P05 | /news | News listing | News and site updates entry point | Homepage “All news” link | Listing content was not extractable in this review | Route observed; page content requires browser review |
-| AI-P06 | /hemohim | Editorial/product guide | HemoHIM informational article | Homepage featured content | Table of contents with in-page anchors; source links; article images; close control in extracted view | Observed; anchor/link behavior not verified |
-| AI-P07 | /absolute-cellactive | Editorial/product guide | Absolute CellActive line overview | Homepage featured content | Table of contents; internal link to ingredients guide; article image; close control in extracted view | Observed; behavior not verified |
-| AI-P08 | /ingredients | Editorial guide | Cosmetic ingredients and INCI guide | Homepage featured content / cross-link | Table of contents with in-page anchors; article content; close control in extracted view | Observed; behavior not verified |
-| AI-P09 | /steps | Editorial guide | Korean skincare steps guide | Homepage featured content | Article content; close control in extracted view | Observed; behavior not verified |
+| AI-P01 | / | Homepage | Main entry, category links, featured guides, news entry | Direct | Logo; material search; category links; featured guides; news links | Partially inventoried from owner observation; behavior mostly unverified |
+| AI-P02 | /health | Category landing | Health and longevity-related content | Homepage category link | Search input; page elements from preliminary extraction | Route observed; manual page inventory pending |
+| AI-P03 | /beauty | Category landing | Beauty and makeup content | Homepage category link | Search input; page elements from preliminary extraction | Route observed; manual page inventory pending |
+| AI-P04 | /care | Category landing | Personal-care content | Homepage category link | Search input; page elements from preliminary extraction | Route observed; manual page inventory pending |
+| AI-P05 | /news | News listing | News and site updates entry point | Homepage news link | News/update section and “All news” entry observed on homepage | Route observed; listing details pending |
+| AI-P06 | /hemohim | Editorial/product guide | HemoHIM informational article | Homepage featured content | Guide entry observed on homepage | Route observed; detailed page inventory pending |
+| AI-P07 | /absolute-cellactive | Editorial/product guide | Absolute CellActive line overview | Homepage featured content | Guide entry observed on homepage | Route observed; detailed page inventory pending |
+| AI-P08 | /ingredients | Editorial guide | Cosmetic ingredients and INCI guide | Homepage featured content | “How to read ingredients” guide entry observed | Route observed; detailed page inventory pending |
+| AI-P09 | /steps | Editorial guide | Korean skincare steps guide | Homepage featured content | “10 steps” guide entry observed | Route observed; detailed page inventory pending |
 
 ### 2.1 URL observations
 
@@ -39,38 +39,41 @@ Evidence limitation: page content was inspected through public page extraction a
 - No complete sitemap-derived URL list has been established.
 - The Home category is displayed on the homepage as “in development”; no public Home route was confirmed in this review.
 
-## 3. Navigation and link inventory
+## 3. Homepage navigation and visible content inventory
 
-| Source | Link/element | Destination | Notes |
+The following observations were reported by the site owner during a manual visual walkthrough in a desktop browser. They describe visible content and appearance only; they are not PASS/FAIL test results.
+
+| ID | Area | Owner-reported observation | Inventory note |
 |---|---|---|---|
-| Homepage | Health category | /health | Public category entry |
-| Homepage | Beauty category | /beauty | Public category entry |
-| Homepage | Care category | /care | Public category entry |
-| Homepage | Home category | Not confirmed | Marked “in development” |
-| Homepage | HemoHIM featured article | /hemohim | Editorial guide |
-| Homepage | Absolute CellActive featured article | /absolute-cellactive | Editorial guide |
-| Homepage | Ingredients guide | /ingredients | Editorial guide |
-| Homepage | 10 steps guide | /steps | Editorial guide |
-| Homepage | All news | /news | News entry point |
-| Absolute CellActive article | Ingredients guide | /ingredients | Internal cross-link |
-| HemoHIM article | Table-of-contents anchors | Same page | Anchor destinations observed in extracted content |
-| Ingredients article | Table-of-contents anchors | Same page | Anchor destinations observed in extracted content |
+| AI-H01 | Header | Logo is visible and readable | Visual presence observed; destination/action not yet checked |
+| AI-H02 | Header | Material search field is present | Search behavior not yet tested |
+| AI-H03 | Header | “Find” button is present and appears darkened | Visual state recorded; whether it is disabled, inactive, or styled this way by default is unknown |
+| AI-H04 | Header | RU language option is present but does not currently work because the Russian-language version is not ready | Owner-reported current limitation; not treated as a defect |
+| AI-H05 | Category navigation | Longevity category is present | Exact destination and click behavior pending |
+| AI-H06 | Category navigation | Beauty and Makeup category is present | Exact destination and click behavior pending |
+| AI-H07 | Category navigation | Personal Care category is present | Exact destination and click behavior pending |
+| AI-H08 | Category navigation | Home and Household is marked as in development | No working destination confirmed |
+| AI-H09 | Guides and reviews | Useful Guides and Reviews section is present | Section content inventoried partially below |
+| AI-H10 | Featured guides | HemoHIM and Absolute CellActive entries are present | Link destinations not manually confirmed in this walkthrough |
+| AI-H11 | Featured guides | “How to read ingredients” and “10 steps” guide entries are present | Link destinations not manually confirmed in this walkthrough |
+| AI-H12 | News | News and Updates section is present | Listing content and route behavior pending |
+| AI-H13 | Hover appearance | Hovering over category/content items visibly changes their appearance | Appearance change observed; no conclusion about navigation or functionality |
+| AI-H14 | Article links | “Read more” links visibly change appearance on hover | Hover styling observed only |
+| AI-H15 | News navigation | “All news” visibly changes appearance on hover | Hover styling observed only |
 
-Header and footer link sets have not yet been exhaustively inspected.
-
-## 4. Interactive elements inventory
+## 4. Preliminary interactive elements inventory
 
 | ID | Page | Element | Evidence | Current status | Manual verification needed |
 |---|---|---|---|---|---|
-| AI-CTL01 | /health | Search input | Input labelled “Search by name” in extracted page | Present; behavior unknown | Enter query, clear query, inspect results and empty state |
-| AI-CTL02 | /beauty | Search input | Input labelled “Search by name” | Present; behavior unknown | Enter query, clear query, inspect results |
-| AI-CTL03 | /care | Search input | Input labelled “Search by name” | Present; behavior unknown | Enter query, clear query, inspect results |
-| AI-CTL04 | /health, /beauty, /care | × button | Button exposed in extracted page | Present; purpose/behavior unknown | Click and observe outcome |
-| AI-CTL05 | /beauty | “All products” selector/entry | Text exposed in extracted page | Element type and behavior unknown | Determine whether it is a tab, filter, button, or static label |
-| AI-CTL06 | /care | “All products” selector/entry | Text exposed in extracted page | Element type and behavior unknown | Determine whether it is a tab, filter, button, or static label |
-| AI-CTL07 | Article pages | Table-of-contents links | Anchor links exposed on article pages | Present; behavior unknown | Click each anchor and verify scroll target |
-| AI-CTL08 | Homepage | Category/article/news links | Links exposed in homepage content | Present; behavior not verified | Open each link and verify destination |
-| AI-CTL09 | Article pages | Source/cross-reference links | Links exposed in article content | Present; destinations not exhaustively checked | Verify destinations and external-domain hand-off |
+| AI-CTL01 | Homepage | Material search input | Owner reports it is visible | Present; search behavior unknown | Enter a query and record the actual result |
+| AI-CTL02 | Homepage | “Find” button | Owner reports it appears darkened | Visual state recorded; enabled/disabled state unknown | Check its state before and after entering a query |
+| AI-CTL03 | Homepage | RU language option | Owner reports it currently does not work because Russian content is not ready | Known owner-reported limitation; not classified as a defect | Confirm current intended behavior and whether the control should be available |
+| AI-CTL04 | Homepage | Category links | Category entries are visible | Destinations and click behavior not yet manually verified | Open each available category and record URL/result |
+| AI-CTL05 | Homepage | Featured guide links | HemoHIM, Absolute CellActive, ingredients guide, and 10 steps are visible | Hover appearance observed on content items; click behavior pending | Open each link and verify destination |
+| AI-CTL06 | Homepage | “Read more” links | Visible on content cards/entries | Hover appearance observed; click behavior pending | Verify each destination |
+| AI-CTL07 | Homepage | “All news” link/button | Visible in news section | Hover appearance observed; click behavior pending | Verify destination and resulting page |
+| AI-CTL08 | /health, /beauty, /care | Category search inputs | Inputs exposed in preliminary page extraction | Present; behavior unknown | Enter query, clear query, inspect results and empty state |
+| AI-CTL09 | Article pages | Table-of-contents links | Anchor links exposed on article pages | Present; behavior unknown | Click each anchor and verify scroll target |
 
 No login, account, cart, checkout, or payment functionality was observed or added to scope.
 
@@ -98,30 +101,25 @@ These are route-based candidate journeys, not executed test cases.
 
 ## 7. Manual browser review required
 
-The owner can help complete the inventory using a normal browser. No site changes are required.
+The owner can complete the inventory using a normal browser. No site changes are required.
 
-First manual task — category page inspection:
-1. Open https://klifehub.net/health on a desktop or laptop.
-2. Wait until the page finishes loading.
-3. Capture one full-page screenshot if possible, or several screenshots covering the entire page.
-4. Click the search field, type a product name that is visibly listed or known to be present, and capture the result. If no products appear, capture that state instead.
-5. Do not infer a defect. Report exactly what appeared and whether the page changed.
+Next manual inventory task:
+1. Continue on the homepage and scroll to the very bottom.
+2. Record every footer section, link label, social link, contact detail, and legal/policy link that is actually visible.
+3. If the footer contains links, hover is not enough: record the visible destination URL where the browser exposes it, but do not click yet.
+4. Report whether there are any additional page sections between the News and footer areas.
+5. Do not assign PASS/FAIL and do not infer defects.
 
-Then repeat the same page capture (without inventing search terms) for:
-- https://klifehub.net/beauty
-- https://klifehub.net/care
-- https://klifehub.net/news
-
-If possible, include the browser name/version and viewport dimensions. Do not share passwords, account data, or private browser information.
+After the homepage footer is inventoried, continue with one page at a time: /health, /beauty, /care, /news, then the guide pages. For each page, first record visible structure and controls; functional checks will be issued separately.
 
 ## 8. Open questions and unknowns
 
-- Is the extracted empty state the initial state, a delayed-loading state, or a search-result state?
-- What are the exact controls and available choices on Beauty and Care?
+- What are the complete header and footer destinations?
+- What is the actual enabled/disabled behavior of the homepage “Find” button?
+- What is the intended behavior of the RU language option before the Russian version is ready?
+- What are the exact destinations of all homepage category, guide, “Read more,” and news links?
 - What product/detail routes are linked from the category pages?
 - What content and pagination, if any, exist on /news?
-- What are the complete header and footer destinations?
-- Are there language controls, consent notices, or other overlays?
 - What is the complete sitemap URL set?
 - What canonical tags, HTTP status codes, and redirect chains are returned?
 - Which external Atomy and third-party destinations are present?
@@ -133,10 +131,11 @@ Included: publicly accessible K-Life Hub pages, navigation, editorial content, c
 
 Excluded: functionality owned by external Atomy services, and any site-owned account, login, cart, checkout, or payment flow not evidenced on K-Life Hub.
 
-No PASS/FAIL results or bug reports are created by this inventory. All control behavior remains unverified until executed and recorded in a separate test run.
+No PASS/FAIL results or bug reports are created by this inventory. Hover appearance is recorded as a visual observation only. Control behavior remains unverified until executed and recorded in a separate test run.
 
 ## 10. Change history
 
 | Version | Date | Change |
 |---|---|---|
 | 1.0 | 2026-12-24 | Created partial route and control inventory from public homepage links and accessible page content. |
+| 1.1 | 2026-12-24 | Added homepage visual inventory from the owner's manual walkthrough; recorded header, categories, guides, news, hover appearance, and known RU-language limitation. |
