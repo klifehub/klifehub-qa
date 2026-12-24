@@ -97,16 +97,16 @@ These are route-based candidate journeys, not executed test cases.
 | HTTP status and redirect chain | Partially observed | Clean route navigation surfaced from .html links; status codes and full chain unknown |
 | External Atomy destinations | Not yet inventoried | Must identify actual links in pages before recording |
 | Other external sources | Partially observed | HemoHIM article exposes cited sources; every target not yet opened |
-| Footer | Partially inventoried from owner observation | Pinterest and Pinterest In social links, plus “All rights reserved”; no other footer content reported |
+| Footer | Partially inventoried from owner observation | two Pinterest social links: one for Russian-speaking users and one for English-speaking users, plus “All rights reserved”; no other footer content reported |
 
 ## 7. Homepage footer inventory
 
-The owner reports that the homepage footer contains Pinterest, Pinterest In, and “All rights reserved”. No other footer elements were found during the review. Social-link destinations and click behavior have not been verified. Contacts and a privacy-policy link were not found.
+The owner reports that the homepage footer contains Pinterest (Russian-language audience), Pinterest (English-language audience), and “All rights reserved”. No other footer elements were found during the review. Social-link destinations and click behavior have not been verified. Contacts and a privacy-policy link were not found.
 
 | ID | Area | Observation | Status |
 |---|---|---|---|
-| AI-F01 | Social links | Pinterest | Visible label reported; destination not verified |
-| AI-F02 | Social links | Pinterest In | Label recorded as reported; destination not verified |
+| AI-F01 | Social links | Pinterest for the Russian-language audience | Destination URL and click behavior not verified |
+| AI-F02 | Social links | Pinterest for the English-language audience | Destination URL and click behavior not verified |
 | AI-F03 | Copyright | “All rights reserved” | Visible text reported |
 | AI-F04 | Other footer content | No other elements reported | Contacts and privacy-policy link not found in owner's review |
 
@@ -152,4 +152,5 @@ No PASS/FAIL results or bug reports are created by this inventory. Hover appeara
 |---|---|---|
 | 1.0 | 2026-12-24 | Created partial route and control inventory from public homepage links and accessible page content. |
 | 1.1 | 2026-12-24 | Added homepage visual inventory from the owner's manual walkthrough; recorded header, categories, guides, news, hover appearance, and known RU-language limitation. |
-| 1.2 | 2026-12-24 | Added owner-reported homepage footer inventory: Pinterest, Pinterest In, and “All rights reserved”. |
+| 1.2 | 2026-12-24 | Added owner-reported homepage footer inventory: Pinterest for Russian-speaking users, Pinterest for English-speaking users, and “All rights reserved”. |
+
