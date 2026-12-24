@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Document ID | AI-001 |
-| Version | 1.2 |
+| Version | 1.3 |
 | Status | In Progress — partial baseline |
 | Product | K-Life Hub |
 | Base URL | https://klifehub.net/ |
@@ -23,7 +23,7 @@ Evidence limitation: the initial route inventory was based on public page extrac
 | ID | Observed route | Page type | Purpose/content | Entry point | Observed elements/links | State |
 |---|---|---|---|---|---|---|
 | AI-P01 | / | Homepage | Main entry, category links, featured guides, news entry | Direct | Logo; material search; category links; featured guides; news links | Partially inventoried from owner observation; behavior mostly unverified |
-| AI-P02 | /health | Category landing | Health and longevity-related content | Homepage category link | Search input; page elements from preliminary extraction | Route observed; manual page inventory pending |
+| AI-P02 | /health | Category landing | Dietary supplement reference and health content | Homepage category link | “Health — dietary supplement reference” heading; category labels; search by name; product cards | Partially inventoried from owner observation; links and behavior unverified |
 | AI-P03 | /beauty | Category landing | Beauty and makeup content | Homepage category link | Search input; page elements from preliminary extraction | Route observed; manual page inventory pending |
 | AI-P04 | /care | Category landing | Personal-care content | Homepage category link | Search input; page elements from preliminary extraction | Route observed; manual page inventory pending |
 | AI-P05 | /news | News listing | News and site updates entry point | Homepage news link | News/update section and “All news” entry observed on homepage | Route observed; listing details pending |
@@ -61,7 +61,7 @@ The following observations were reported by the site owner during a manual visua
 | AI-H14 | Article links | “Read more” links visibly change appearance on hover | Hover styling observed only |
 | AI-H15 | News navigation | “All news” visibly changes appearance on hover | Hover styling observed only |
 
-## 4. Preliminary interactive elements inventory
+## 3.1. Health page (/health) — owner-reported observations\n\nThe following information was reported by the owner after a visual review of the page. It records visible structure only and does not verify search, filtering, card actions, or links.\n\n| ID | Area | Observation | Note |\n|---|---|---|---|\n| AI-HE01 | Page heading | “Health — dietary supplement reference” | Heading text recorded from owner report |\n| AI-HE02 | Categories/filters | “All”, “Immunity”, “Vitamins”, “Nutrition”, “Digestion”, “Omega”, “Plant extracts”, “Minerals”, “Gluten” | Labels recorded from owner report; functionality not tested |\n| AI-HE03 | Search | “Search by name” field | Presence recorded; search not executed |\n| AI-HE04 | Cards | Two product cards appear in the upper area; further cards below are arranged in groups of three | Exact total count and card titles have not yet been recorded |\n| AI-HE05 | Card content | Cards show a category/section reference, title, short description, and a “Learn more” button | Button destination and behavior not checked |\n\n## 4. Preliminary interactive elements inventory
 
 | ID | Page | Element | Evidence | Current status | Manual verification needed |
 |---|---|---|---|---|---|
@@ -72,7 +72,7 @@ The following observations were reported by the site owner during a manual visua
 | AI-CTL05 | Homepage | Featured guide links | HemoHIM, Absolute CellActive, ingredients guide, and 10 steps are visible | Hover appearance observed on content items; click behavior pending | Open each link and verify destination |
 | AI-CTL06 | Homepage | “Read more” links | Visible on content cards/entries | Hover appearance observed; click behavior pending | Verify each destination |
 | AI-CTL07 | Homepage | “All news” link/button | Visible in news section | Hover appearance observed; click behavior pending | Verify destination and resulting page |
-| AI-CTL08 | /health, /beauty, /care | Category search inputs | Inputs exposed in preliminary page extraction | Present; behavior unknown | Enter query, clear query, inspect results and empty state |
+| AI-CTL08 | /health, /beauty, /care | Category search inputs | Owner confirmed the “Search by name” field on /health | Presence confirmed on /health; behavior unknown | At a later test stage, enter a query, clear it, and inspect results and empty state |
 | AI-CTL09 | Article pages | Table-of-contents links | Anchor links exposed on article pages | Present; behavior unknown | Click each anchor and verify scroll target |
 
 No login, account, cart, checkout, or payment functionality was observed or added to scope.
@@ -112,7 +112,7 @@ The owner reports that the homepage footer contains Pinterest (Russian-language 
 
 ## 8. Manual browser review required
 
-Next task: open `/health` and inventory its visible structure from top to bottom. Record the page title/headings, sections, cards, product/material titles, search/filter controls, buttons, and link labels. Do not click controls or assign PASS/FAIL. Text is sufficient; screenshots are optional.
+Next task: open `/beauty` and inventory its visible structure from top to bottom. Record the page title/headings, sections, cards, product/material titles, search/filter controls, buttons, and link labels. Do not click controls or assign PASS/FAIL. Text is sufficient; screenshots are optional.
 
 The owner can complete the inventory using a normal browser. No site changes are required.
 
@@ -123,7 +123,7 @@ Next manual inventory task:
 4. Report whether there are any additional page sections between the News and footer areas.
 5. Do not assign PASS/FAIL and do not infer defects.
 
-After the homepage footer is inventoried, continue with one page at a time: /health, /beauty, /care, /news, then the guide pages. For each page, first record visible structure and controls; functional checks will be issued separately.
+After the homepage and partial /health inventory, continue one page at a time: /beauty, /care, /news, then the guide pages. For each page, first record visible structure and controls; functional checks will be issued separately.
 
 ## 9. Open questions and unknowns
 
@@ -152,5 +152,5 @@ No PASS/FAIL results or bug reports are created by this inventory. Hover appeara
 |---|---|---|
 | 1.0 | 2026-12-24 | Created partial route and control inventory from public homepage links and accessible page content. |
 | 1.1 | 2026-12-24 | Added homepage visual inventory from the owner's manual walkthrough; recorded header, categories, guides, news, hover appearance, and known RU-language limitation. |
-| 1.2 | 2026-12-24 | Added owner-reported homepage footer inventory: Pinterest for Russian-speaking users, Pinterest for English-speaking users, and “All rights reserved”. |
+| 1.2 | 2026-12-24 | Added owner-reported homepage footer inventory: Pinterest for Russian-speaking users, Pinterest for English-speaking users, and “All rights reserved”. |\n| 1.3 | 2026-12-24 | Added partial visual inventory of /health: heading, category labels, search field, and card layout. Card titles and control behavior remain unrecorded/unverified. |
 
