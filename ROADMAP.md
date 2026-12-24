@@ -79,7 +79,7 @@ The exact live page inventory, page templates, navigation elements, interactive 
 | # | Stage | Planned state | Completion evidence |
 |---:|---|---|---|
 | 1 | Repository and project foundation | IN PROGRESS | Repository, bilingual README, this roadmap, project conventions and initial documentation committed and verified. |
-| 2 | Product analysis and test planning | IN PROGRESS | Inspected page inventory, scope, strategy, plan, environment, risks and traceability. |
+| 2 | Product analysis and test planning | IN PROGRESS | PO-001 v1.0 and partial AI-001 v1.0 committed in English/Russian; remaining inventory and planning artifacts still required. |
 | 3 | Comprehensive manual testing | NOT STARTED | Approved checklists/cases, real execution runs, evidence and summary. |
 | 4 | Defect management and retesting | NOT STARTED | Reproducible defect records, lifecycle and retest history, if defects are found. |
 | 5 | Python/Selenium/pytest automation | NOT STARTED | Maintainable tests, setup instructions, execution records and limitations. |
@@ -122,6 +122,7 @@ Stage completion is not inferred from creating a folder or a template. Each stag
 ## 5. Stage 2 — Product analysis and test planning
 
 ### 5.1 Website reconnaissance and application inventory
+**Status: PARTIAL BASELINE CREATED — AI-001 v1.0.** Bilingual route/control inventory committed at `docs/en/application-inventory.md` and `docs/ru/application-inventory.md`. Nine public routes are currently recorded. Full sitemap coverage, footer/navigation completeness, runtime control behavior, product routes, external destinations, and responsive variants remain open; Stage 2 is not complete.
 Inspect the live website without changing it. Record:
 - Every discovered public URL and page title.
 - URL patterns, canonical URL behavior where observable, redirects and error responses.
